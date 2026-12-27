@@ -71,14 +71,12 @@ cite{display:block;margin-top:22px;font:400 16px/1.4 Archivo,Arial,sans-serif;co
 <figure><img src="img/gary-guarda-2000.jpg" srcset="img/gary-guarda-1000.jpg 1000w, img/gary-guarda-2000.jpg 1456w" sizes="100vw" width="1456" height="1080" alt="Gary guarda in basso, le mani una sull’altra" loading="lazy"></figure>
 <blockquote>Credevo sempre al vero amore. Dove è morta la mia Mariettina, vado a morire anche io.</blockquote>
 <section class="testo"><h2>La stessa stanza</h2><p>È tornato un’altra volta, per restare. Ha voluto la stessa stanza dove Marittiella lo aveva salutato.</p><p>La sua canzone è «Reginella». «La cantavo sempre.»</p></section>
-<figure class="video"><a href="https://youmedia.fanpage.it/video/aa/YAxDyOSwnV1BqB8p" data-v="YAxDyOSwnV1BqB8p" target="_blank" rel="noopener"><img src="img/gary-canta-2000.jpg" srcset="img/gary-canta-1000.jpg 1000w, img/gary-canta-2000.jpg 1456w" sizes="100vw" width="1456" height="1080" alt="Gary canta seduto in poltrona" loading="lazy"><i></i><span>«Gary, 102 anni pieni d’amore»</span></a><figcaption>Il video su Fanpage.it, 4 minuti e mezzo</figcaption></figure>
+<figure class="video"><a href="https://youmedia.fanpage.it/video/aa/YAxDyOSwnV1BqB8p" target="_blank" rel="noopener"><img src="img/gary-canta-2000.jpg" srcset="img/gary-canta-1000.jpg 1000w, img/gary-canta-2000.jpg 1456w" sizes="100vw" width="1456" height="1080" alt="Gary canta seduto in poltrona" loading="lazy"><i></i><span>«Gary, 102 anni pieni d’amore»</span></a><figcaption>Il video su Fanpage.it, 4 minuti e mezzo</figcaption></figure>
 <section class="pod"><h2>Ascolta il racconto</h2><p>Dal podcast «Confessioni di un Giornalista»</p><a href="https://open.spotify.com/episode/1hUvuqKuALA1WGgx0y3ar2" data-p="1hUvuqKuALA1WGgx0y3ar2" target="_blank" rel="noopener"><i></i><span><b>Trovare l’amore a 102 anni è possibile. La storia di Gary.</b><small>Dopo 77 anni, in una casa per anziani, si sono incontrati di nuovo.</small></span><time>3 min</time></a></section>
 </main>
 <footer class="fine"><h2>«Il cuore è uno solo.»</h2><a href="/">Torna ai reportage</a><small>© Carmine Benincasa</small></footer>
 <script>
-/* Video e podcast partono dentro la pagina solo quando si clicca. */
-document.querySelectorAll('[data-v]').forEach(function(a){a.addEventListener('click',function(e){
- if(e.metaKey||e.ctrlKey)return;e.preventDefault();var f=document.createElement('iframe');f.src='https://youmedia.fanpage.it/embed/'+a.dataset.v;f.allow='autoplay; fullscreen';f.allowFullscreen=true;f.title=a.innerText;a.replaceWith(f)})});
+/* Il podcast parte dentro la pagina solo quando si clicca. */
 document.querySelectorAll('[data-p]').forEach(function(a){a.addEventListener('click',function(e){
  if(e.metaKey||e.ctrlKey)return;e.preventDefault();var f=document.createElement('iframe');f.src='https://open.spotify.com/embed/episode/'+a.dataset.p;f.allow='autoplay; encrypted-media; fullscreen';f.title=a.querySelector('b').innerText;a.replaceWith(f)})});
 </script></body></html>

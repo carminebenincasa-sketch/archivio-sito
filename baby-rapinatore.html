@@ -72,13 +72,11 @@ cite{display:block;margin-top:22px;font:400 16px/1.4 Archivo,Arial,sans-serif;co
 <figure><img src="img/rapino-murale-2000.jpg" srcset="img/rapino-murale-1000.jpg 1000w, img/rapino-murale-2000.jpg 2000w" sizes="100vw" width="2000" height="1125" alt="Il ragazzo incappucciato sullo scooter passa davanti a un grande murale nel centro di Napoli" loading="lazy"></figure>
 <section class="testo"><h2>Ugo</h2><p>Pochi giorni prima era morto Ugo Russo, 15 anni, ucciso da un carabiniere durante un tentativo di rapina.</p><p>«Come è capitato a lui può capitare anche a me, a un mio amico.»</p></section>
 <blockquote>Quando scendo la mattina, tutte le mattine, ho quest’ansia: scendo, faccio una rapina e l’altra persona ha una pistola con sé e mi spara.</blockquote>
-<figure class="video"><a href="https://youmedia.fanpage.it/video/aa/XmGg4OSwhOYrlsuF" data-v="XmGg4OSwhOYrlsuF" target="_blank" rel="noopener"><img src="img/rapino-vesuvio-2000.jpg" srcset="img/rapino-vesuvio-1000.jpg 1000w, img/rapino-vesuvio-2000.jpg 2000w" sizes="100vw" width="2000" height="1125" alt="La sagoma nera di Ciro davanti a Napoli e al Vesuvio" loading="lazy"><i></i><span>«Il futuro? Morte o in galera»</span></a><figcaption>L’intervista completa su Fanpage.it, 6 marzo 2020, 6 minuti e mezzo</figcaption></figure>
+<figure class="video"><a href="https://youmedia.fanpage.it/video/aa/XmGg4OSwhOYrlsuF" target="_blank" rel="noopener"><img src="img/rapino-vesuvio-2000.jpg" srcset="img/rapino-vesuvio-1000.jpg 1000w, img/rapino-vesuvio-2000.jpg 2000w" sizes="100vw" width="2000" height="1125" alt="La sagoma nera di Ciro davanti a Napoli e al Vesuvio" loading="lazy"><i></i><span>«Il futuro? Morte o in galera»</span></a><figcaption>L’intervista completa su Fanpage.it, 6 marzo 2020, 6 minuti e mezzo</figcaption></figure>
 </main>
 <footer class="fine"><h2>«Però è un lavoro…»</h2><a href="/">Torna ai reportage</a><small>© Carmine Benincasa</small></footer>
 <script>
-/* Video e podcast partono dentro la pagina solo quando si clicca. */
-document.querySelectorAll('[data-v]').forEach(function(a){a.addEventListener('click',function(e){
- if(e.metaKey||e.ctrlKey)return;e.preventDefault();var f=document.createElement('iframe');f.src='https://youmedia.fanpage.it/embed/'+a.dataset.v;f.allow='autoplay; fullscreen';f.allowFullscreen=true;f.title=a.innerText;a.replaceWith(f)})});
+/* Il podcast parte dentro la pagina solo quando si clicca. */
 document.querySelectorAll('[data-p]').forEach(function(a){a.addEventListener('click',function(e){
  if(e.metaKey||e.ctrlKey)return;e.preventDefault();var f=document.createElement('iframe');f.src='https://open.spotify.com/embed/episode/'+a.dataset.p;f.allow='autoplay; encrypted-media; fullscreen';f.title=a.querySelector('b').innerText;a.replaceWith(f)})});
 </script></body></html>
