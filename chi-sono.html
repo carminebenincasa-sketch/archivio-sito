@@ -58,6 +58,23 @@
 <div class="paragraph cb-video"><video src="img/storia/video-reportage.mp4" poster="img/storia/video-reportage.jpg" autoplay muted loop playsinline controls preload="metadata"></video></div>
 <div  class="paragraph paragraph--type--text paragraph--view-mode--default"><div class="container"><div class="inner-wrapper">
 <div class="clearfix text-formatted field field--name-field-text field--type-text-long field--label-hidden field__item"><p dir="ltr">Dal 3 maggio 2021, dopo tanti anni di lavoro con fotocamere e ottiche Leica, entra ufficialmente nella famiglia Leica tra i “Certified” come fotografo e videomaker.</p></div></div></div></div>
+<style>
+.cb-pod{display:grid;grid-template-columns:1fr auto;gap:7vw;align-items:center;max-width:1100px;margin:0 auto;padding:90px 60px;color:#fff;font-family:'Roboto',sans-serif}
+.cb-pod h2{font-size:clamp(28px,3.2vw,44px);line-height:1.12;margin:0 0 22px;color:#fff;font-weight:700}.cb-pod p{font-size:19px;line-height:1.6;margin:0 0 1em;max-width:32em;color:#fff}
+.cb-pod-l{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.cb-pod-l a{border:1px solid #fff;color:#fff;padding:12px 20px;font-size:16px;text-decoration:none}.cb-pod-l a:hover,.cb-pod-l a:focus-visible{background:#fff;color:#000}
+.cb-pod-v{position:relative;width:min(340px,30vw)}.cb-pod-v video{width:100%;height:auto;aspect-ratio:4/5;display:block;background:#000}
+.cb-pod-v button{position:absolute;right:12px;top:12px;background:#000c;color:#fff;border:1px solid #fff8;padding:10px 14px;font:500 14px/1 'Roboto',sans-serif;cursor:pointer}
+@media(max-width:767px){.cb-pod{grid-template-columns:1fr;padding:60px 24px;gap:34px}.cb-pod-v{width:100%;max-width:420px}}
+</style>
+<section id="podcast" class="paragraph cb-pod"><div><h2>Confessioni di un Giornalista</h2>
+<p>Il mio podcast nasce dall’esigenza di raccontare ciò che mi accade stando dall’altra parte della camera.</p>
+<p>Essere imparziali è un nostro obbligo, sempre. Ma i sentimenti e le emozioni non si possono nascondere a lungo.</p>
+<div class="cb-pod-l"><a href="https://open.spotify.com/show/0JcBgN5f65kly93T6lTjBy" target="_blank" rel="noopener">Ascolta su Spotify</a><a href="https://podcasts.apple.com/it/podcast/id1555132649" target="_blank" rel="noopener">Ascolta su Apple Podcasts</a></div></div>
+<div class="cb-pod-v"><video src="video/podcast.mp4" poster="video/podcast.jpg" width="720" height="900" muted loop playsinline preload="none" aria-label="Video di presentazione del podcast"></video><button type="button">Attiva audio</button></div></section>
+<script>(function(){var v=document.querySelector('.cb-pod-v video'),b=document.querySelector('.cb-pod-v button');
+b.onclick=function(){v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}b.textContent=v.muted?'Attiva audio':'Togli audio'};
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.controls=true;return}
+new IntersectionObserver(function(e){if(e[e.length-1].isIntersecting){var p=v.play();if(p)p.catch(function(){v.controls=true})}else v.pause()},{threshold:.3}).observe(v)})();</script>
 <div id="attrezzatura" class="paragraph paragraph--type--text paragraph--view-mode--default"><div class="container"><div class="inner-wrapper">
 <div class="clearfix text-formatted field field--name-field-text field--type-text-long field--label-hidden field__item"><h2>La mia attrezzatura</h2><p dir="ltr">Gli strumenti con cui racconto le storie: pochi, affidabili, scelti per lavorare in ogni condizione senza mai mettermi limiti.</p></div></div></div></div>
 <div class="dark-theme-paragraph paragraph paragraph--type--hero-image paragraph--view-mode--default cb-prod"><div class="field field--name-field-media field--type-entity-reference field--label-hidden field__items"><div class="field__item">
