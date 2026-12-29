@@ -71,3 +71,4 @@ footer{padding:40px 5vw;border-top:1px solid #222;font-size:13px;opacity:.6;disp
 .hero.libro h2{font-size:clamp(30px,8.4vw,44px)}
 .hero.libro p{margin:12px 0 20px}
 .hero.libro:after{background:linear-gradient(0deg,#000d 0%,#0006 30%,#0000 50%)}}
+.hero.libro .cap .autore{display:block;font-size:.95rem;letter-spacing:.18em;text-transform:uppercase;opacity:.85;margin-bottom:.4rem}
