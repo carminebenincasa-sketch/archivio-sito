@@ -214,7 +214,7 @@ var telefono=/iPhone|iPod|Android.*Mobile/i.test(navigator.userAgent),tavoletta=
 var verticale=function(){return innerHeight>innerWidth},piccolo=telefono||(tavoletta&&verticale());
 
 /* lettore dei miei video su Vimeo: messaggi alla finestra del lettore */
-var CASA='https://player.vimeo.com',video=[];
+var CASA='https://player.vimeo.com',video=[],ALTRI={playProgress:'timeupdate',finish:'ended'};
 function Video(el){
  var v=this,d=el.dataset;v.ascolti={};v.coda=[];v.pronto=false;v.fermo=!('parte' in d);v.volume=0;
  v.f=doc.createElement('iframe');v.f.title='Video di Carmine Benincasa';v.f.allow='autoplay; fullscreen; picture-in-picture; encrypted-media';v.f.referrerPolicy='strict-origin-when-cross-origin';
@@ -232,7 +232,7 @@ addEventListener('message',function(e){
  video.forEach(function(v){
   if(e.source!==v.f.contentWindow)return;
   if((m.event==='ready'||m.method==='ping')&&!v.pronto){v.pronto=true;v.coda.splice(0).forEach(function(c){v.di(c[0],c[1])})}
-  else if(m.event&&v.ascolti[m.event])v.ascolti[m.event](m.data||{})})});
+  else if(m.event){var n=ALTRI[m.event]||m.event;if(v.ascolti[n])v.ascolti[n](m.data||{})}})});
 
 /* misura vera dello schermo, anche con le barre del telefono */
 function misura(){doc.documentElement.style.setProperty('--alto',innerHeight+'px');pila.style.transitionDuration='0s';posa();pila.offsetHeight;pila.style.transitionDuration=''}
