@@ -140,3 +140,10 @@ h1,h2,p,figure,ul{margin:0}
 .note a{margin-left:24px;color:#bbb;text-decoration:none}.note a:hover{color:#fff}
 @media (max-width:767px){.piede{padding:40px 24px 24px}.sopra,.note{flex-direction:column;align-items:flex-start}.note a{margin:0 18px 0 0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nasce{opacity:1;transform:none;transition:none}}
+
+/* copertine a tutto schermo: sul telefono sempre, nella pagina del libro anche sul computer */
+.quadro:has(.sfumato){height:100%}.quadro:has(.sfumato) img{height:100%;object-fit:cover}
+@media (max-width:767px){
+.quadro{height:100%}.quadro img{height:100%;object-fit:cover}
+.insegna{padding-bottom:90px}.insegna>*{max-width:none;padding-right:24px}
+.scheda{position:static;width:auto;padding:22px 24px 0}}
